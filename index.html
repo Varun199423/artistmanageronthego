@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artist Manager On The Go</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <nav class="bg-white shadow mb-8">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="index.html" class="text-2xl font-bold">Artist Manager</a>
+      <div class="space-x-4">
+        <a href="index.html" class="hover:text-blue-600">Home</a>
+        <a href="about.html" class="hover:text-blue-600">About Us</a>
+        <a href="contact.html" class="hover:text-blue-600">Contact</a>
+      </div>
+    </div>
+  </nav>
+  <main class="container mx-auto px-4">
+    <section class="mb-12">
+      <h1 class="text-4xl font-bold mb-4 text-center">Our Past Events</h1>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+        <!-- Example Cloudinary images -->
+        <img src="https://res.cloudinary.com/demo/image/upload/sample.jpg" alt="Event 1" class="rounded shadow">
+        <img src="https://res.cloudinary.com/demo/image/upload/sample.jpg" alt="Event 2" class="rounded shadow">
+        <img src="https://res.cloudinary.com/demo/image/upload/sample.jpg" alt="Event 3" class="rounded shadow">
+      </div>
+      <h2 class="text-2xl font-semibold mb-4 text-center">Event Videos</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Example YouTube embed -->
+        <div class="aspect-w-16 aspect-h-9">
+          <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Event Video 1" frameborder="0" allowfullscreen class="w-full h-64"></iframe>
+        </div>
+        <!-- Example Vimeo embed -->
+        <div class="aspect-w-16 aspect-h-9">
+          <iframe src="https://player.vimeo.com/video/76979871" title="Event Video 2" frameborder="0" allowfullscreen class="w-full h-64"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-white mt-12 py-6 shadow text-center">
+    &copy; 2025 Artist Manager On The Go. All rights reserved.
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
