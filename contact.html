@@ -1,56 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Us - Artist Manager On The Go</title>
-  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Artist Manager On The Go</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="bg-gray-50 text-gray-900">
-  <nav class="bg-white shadow mb-8">
-    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
-      <a href="index.html" class="text-2xl font-bold">Artist Manager</a>
-      <div class="space-x-4">
-        <a href="index.html" class="hover:text-blue-600">Home</a>
-        <a href="about.html" class="hover:text-blue-600">About Us</a>
-        <a href="contact.html" class="hover:text-blue-600">Contact</a>
-      </div>
-    </div>
-  </nav>
-  <main class="container mx-auto px-4">
-    <section class="max-w-lg mx-auto bg-white p-8 rounded shadow mb-8">
-      <h1 class="text-3xl font-bold mb-4">Contact Us</h1>
-      <form action="https://formspree.io/f/your-form-id" method="POST" class="space-y-4">
-        <div>
-          <label for="name" class="block font-semibold mb-1">Name</label>
-          <input type="text" id="name" name="name" required class="w-full border border-gray-300 rounded px-3 py-2">
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">A.M. OnTheGo</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="events.html">Sample Events</a></li>
+                    <li><a href="contact.html" class="active">Contact Us</a></li>
+                </ul>
+            </nav>
         </div>
-        <div>
-          <label for="email" class="block font-semibold mb-1">Email</label>
-          <input type="email" id="email" name="email" required class="w-full border border-gray-300 rounded px-3 py-2">
+    </header>
+
+    <main>
+        <section class="container content-section">
+            <h2>Get In Touch</h2>
+            <p>Ready to plan your next event? We'd love to hear from you.</p>
+
+            <div class="contact-grid">
+                <div class="contact-form">
+                    <form action="#" method="post">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                        
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                        
+                        <label for="message">How can we help?</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>Contact Details</h3>
+                    <p><strong>Email:</strong> contact@artistmanageronthego.com</p>
+                    <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+                    <p><strong>Address:</strong> 123 Event Lane, Celebration City, 45678</p>
+                    
+                    <h3>Our Location</h3>
+                    <!-- Replace with your Google Maps embed code -->
+                    <div class="map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2968393537283!2d-73.98822468459388!3d40.75518427932757!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6434419%3A0x83d5763935b54c7d!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1614285532556!5m2!1sen!2sus" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Artist Manager On The Go | Event Experts</p>
         </div>
-        <div>
-          <label for="message" class="block font-semibold mb-1">Message</label>
-          <textarea id="message" name="message" rows="4" required class="w-full border border-gray-300 rounded px-3 py-2"></textarea>
-        </div>
-        <button type="submit" class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700">Send Message</button>
-      </form>
-    </section>
-    <section class="max-w-lg mx-auto bg-white p-6 rounded shadow text-center">
-      <h2 class="text-xl font-semibold mb-2">Other Ways to Reach Us</h2>
-      <p class="mb-2">Phone: <a href="tel:+919167696112" class="text-blue-600 hover:underline">+91-9167696112</a></p>
-      <p class="mb-2">Email: <a href="mailto:varunkumar@artistmanageronthego.com" class="text-blue-600 hover:underline">varunkumar@artistmanageronthego.com</a></p>
-      <div class="flex justify-center space-x-4 mt-4">
-        <a href="https://instagram.com/yourpage" target="_blank" class="text-blue-600 hover:underline">Instagram</a>
-        <a href="https://facebook.com/yourpage" target="_blank" class="text-blue-600 hover:underline">Facebook</a>
-        <a href="https://twitter.com/yourpage" target="_blank" class="text-blue-600 hover:underline">Twitter</a>
-      </div>
-    </section>
-  </main>
-  <footer class="bg-white mt-12 py-6 shadow text-center">
-    &copy; 2025 Artist Manager On The Go. All rights reserved.
-  </footer>
-  <script src="js/script.js"></script>
+    </footer>
 </body>
 </html>
